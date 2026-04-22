@@ -1,18 +1,18 @@
 
 export function Header() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark  fixed-top">
+    <nav className="navbar navbar-expand-lg navbar-dark  fixed-top" >
       <div className="container">
 
         <a className="navbar-brand fs-4" href="#">
-         Portfolio
+         <h3>Juber</h3>
         </a>
 
 
         <div className="collapse navbar-collapse nav-div" id="navbarNav">
           <ul className="navbar-nav me-auto">
 
-            <li className="nav-item">
+            <li className="nav-item ">
               <a className="nav-link active" href="#">Home</a>
             </li>
 
@@ -21,11 +21,11 @@ export function Header() {
             </li>
 
              <li className="nav-item">
-              <a className="nav-link active" href="#">Project</a>
+              <a className="nav-link active " href="#project"  >Project</a>
             </li>
 
               <li className="nav-item">
-              <a className="nav-link active" href="#">Contact</a>
+              <a className="nav-link active" href="#footer">Contact</a>
             </li>
 
           </ul>

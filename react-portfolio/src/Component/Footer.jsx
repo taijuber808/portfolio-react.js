@@ -3,7 +3,7 @@ import React from 'react'
 export function Footer() {
     return (
         <>
-            <footer className="bg-dark text-light text-center p-3">
+            <footer className="bg-dark text-light text-center p-3" id='footer'>
                 <h3>React Js</h3>
                 <h4>Frontend Developer | React Developer</h4>
 
@@ -12,8 +12,8 @@ export function Footer() {
                     <div className='div-1'>
                         <p><a href="">Home</a></p>
                         <p><a href="">About</a></p>
-                        <p><a href="">Project</a></p>
-                        <p><a href="">Contact</a></p>
+                        <p><a href="#project">Project</a></p>
+                        <p><a href="#footer">Contact</a></p>
                     </div>
 
                     <div className='div-2'>
